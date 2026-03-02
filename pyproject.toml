@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arc-store"
+version = "0.1.0"
+description = "Zero-dependency EAV+graph knowledge store with ACCUMULATE arithmetic patching and evidence vault"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["knowledge-graph", "arc", "eav", "evidence-vault", "zero-dependency"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.scripts]
+arc-store-demo = "arc_store.__main__:run_demo"
+
+[project.urls]
+Repository = "https://github.com/your-org/arc-store"
+
+[tool.setuptools]
+packages = ["arc_store"]
+
+[tool.setuptools.package-dir]
+"arc_store" = "."
+
+[tool.setuptools.package-data]
+"arc_store" = ["py.typed"]
